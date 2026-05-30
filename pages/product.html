@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eNVision - Showcase Products</title>
+  <!-- Link Poppins Font & Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container navbar">
+      <a href="../index.html" class="logo">eNVision</a>
+      
+      <!-- Hamburger Menu Toggle for Mobile -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="product.html" class="active">Products</a></li>
+        <li><a href="rewards.html">Rewards</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="order.html" class="btn-order-now-mobile" style="display: none;">Order Now!</a></li>
+      </ul>
+      
+      <a href="order.html" class="btn-order-now">Order Now!</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-banner product-banner" style="background-image: url('../assets/images/Banner Product.png');"></div>
+    </div>
+  </section>
+
+  <!-- Showcase Products Section -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="product-section-header">
+        <h2 class="section-title">Showcase Products</h2>
+      </div>
+
+      <!-- Sorting Filter Dropdown -->
+      <div class="product-filters">
+        <select class="sort-select" id="product-sort" aria-label="Sort products display">
+          <option value="default">Sort By</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name-az">Name: A to Z</option>
+        </select>
+      </div>
+
+      <div class="product-grid" id="products-list-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-price="550000" data-name="PARZIN PZ66009 Eyeglasses">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/PARZIN PZ66009 Eyeglasses.png" alt="PARZIN PZ66009 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN PZ66009 Eyeglasses</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 550.000</span>
+            <span class="product-price-strike">Rp. 750.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p1">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-price="750000" data-name="PARZIN 61050 Eyeglasses">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/PARZIN 61050 Eyeglasses.png" alt="PARZIN 61050 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN 61050 Eyeglasses</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 750.000</span>
+            <span class="product-price-strike">Rp. 1.250.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p2">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-price="750000" data-name="DANDELION DLN02">
+          <span class="product-tag">Dandelion</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/DANDELION DLN02.png" alt="DANDELION DLN02" class="product-image">
+          </div>
+          <h3 class="product-name">DANDELION DLN02</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 750.000</span>
+            <span class="product-price-strike">Rp. 1.250.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p3">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-price="1000000" data-name="TOCCO TOSCANO TT1011">
+          <span class="product-tag">Tocco</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/TOCCO TOSCANO TT1011.png" alt="TOCCO TOSCANO TT1011" class="product-image">
+          </div>
+          <h3 class="product-name">TOCCO TOSCANO TT1011</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 1.000.000</span>
+            <span class="product-price-strike">Rp. 1.450.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p4">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-price="299000" data-name="PARZIN PZ66234 Eyeglasses">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/PARZIN PZ66234 Eyeglasses.png" alt="PARZIN PZ66234 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN PZ66234 Eyeglasses</h3>
+          <p class="product-desc">Stylish square-frame eyewear crafted for confident and contemporary looks with exceptional comfort and lasting performance.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 299.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p5">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-price="680000" data-name="PARZIN PZ66318 Eyeglasses">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/PARZIN PZ66318 Eyeglasses.png" alt="PARZIN PZ66318 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN PZ66318 Eyeglasses</h3>
+          <p class="product-desc">Durable optical glasses featuring premium materials and ergonomic comfort for long-lasting performance and optical alignment.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 680.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p6">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-price="499000" data-name="DANDELION DL8815">
+          <span class="product-tag">Dandelion</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/DANDELION DL8815.png" alt="DANDELION DL8815" class="product-image">
+          </div>
+          <h3 class="product-name">DANDELION DL8815</h3>
+          <p class="product-desc">Minimalist frame designed for everyday versatility and durability with a clean aesthetic and visual balance support.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 499.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p7">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-price="1599000" data-name="TOCCO TOSCANO TT1059">
+          <span class="product-tag">Tocco</span>
+          <div class="product-image-container">
+            <img src="../assets/images/Products/TOCCO TOSCANO TT1059.png" alt="TOCCO TOSCANO TT1059" class="product-image">
+          </div>
+          <h3 class="product-name">TOCCO TOSCANO TT1059</h3>
+          <p class="product-desc">Elegant titanium-inspired design with lightweight construction and superior wearing comfort experience for all-day reliability.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 1.599.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p8">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- Footer Brand -->
+      <div class="footer-brand">
+        <a href="../index.html" class="footer-logo">eNVision</a>
+        <p class="footer-desc">See The World With Style</p>
+        <p class="footer-desc">
+          eNVision is committed to delivering premium eyewear that combines exceptional clarity, modern design, and all-day comfort. Our collection is crafted to help you see better, look better, and feel more confident every day.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://www.youtube.com" class="social-icon" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.519 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.869.508 9.388.508 9.388.508s7.519 0 9.388-.508a3.002 3.002 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.facebook.com" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://x.com" class="social-icon" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Extra Links -->
+      <div>
+        <h3 class="footer-title">Extra Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="rewards.html">Rewards</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="footer-title">Contact</h3>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Medika Square, Jakarta, Indonesia</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>info.envision@gmail.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.149 15.149 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>(+62) 856-1287-9087</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2026 eNVision. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Link Common JS, Cart and Sorting handlers -->
+  <script src="../js/main.js"></script>
+  <script src="../js/cart.js"></script>
+  
+  <script>
+    // Live client-side grid sorting logic (High interactivity!)
+    document.addEventListener('DOMContentLoaded', () => {
+      const sortSelect = document.getElementById('product-sort');
+      const grid = document.getElementById('products-list-grid');
+      
+      if (sortSelect && grid) {
+        sortSelect.addEventListener('change', () => {
+          const val = sortSelect.value;
+          const cards = Array.from(grid.querySelectorAll('.product-card'));
+          
+          if (val === 'price-low') {
+            cards.sort((a, b) => parseInt(a.getAttribute('data-price')) - parseInt(b.getAttribute('data-price')));
+          } else if (val === 'price-high') {
+            cards.sort((a, b) => parseInt(b.getAttribute('data-price')) - parseInt(a.getAttribute('data-price')));
+          } else if (val === 'name-az') {
+            cards.sort((a, b) => a.getAttribute('data-name').localeCompare(b.getAttribute('data-name')));
+          } else {
+            // default DOM order (restore baseline)
+            cards.sort((a, b) => a.querySelector('.btn-add-cart').getAttribute('data-id').localeCompare(b.querySelector('.btn-add-cart').getAttribute('data-id')));
+          }
+          
+          // Re-append elements in new sorted order
+          cards.forEach(card => grid.appendChild(card));
+        });
+      }
+    });
+  </script>
+</body>
+</html>

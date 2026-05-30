@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>eNVision - See The World With Style</title>
+  <!-- Link Poppins Font & Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container navbar">
+      <a href="index.html" class="logo">eNVision</a>
+      
+      <!-- Hamburger Menu Toggle for Mobile -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="pages/product.html">Products</a></li>
+        <li><a href="pages/rewards.html">Rewards</a></li>
+        <li><a href="pages/about.html">About</a></li>
+        <!-- Hidden by default, shown inside mobile slide-out nav -->
+        <li><a href="pages/order.html" class="btn-order-now-mobile" style="display: none;">Order Now!</a></li>
+      </ul>
+      
+      <a href="pages/order.html" class="btn-order-now">Order Now!</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-banner" style="background-image: url('assets/images/Banner Home.png');"></div>
+    </div>
+  </section>
+
+  <!-- Why Choose eNVision Section -->
+  <section class="section-padding">
+    <div class="container why-envision">
+      <div class="why-left">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Why Customers Choose eNVision</h2>
+        <p class="why-description">
+          eNVision is dedicated to redefining the modern optical experience through premium craftsmanship, innovative lens technology, and timeless frame collections. Every product is carefully designed to provide exceptional comfort, crystal-clear vision, and sophisticated style for every occasion. With a passion for quality and customer satisfaction, eNVision continues to deliver eyewear solutions trusted by customers worldwide.
+        </p>
+        
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            </div>
+            <div class="stat-number">12K</div>
+            <div class="stat-label">Happy Customers</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            </div>
+            <div class="stat-number">2+</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <div class="stat-number">5+</div>
+            <div class="stat-label">Worldwide Shipping</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Premium Authentic</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-right">
+        <div class="why-card">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3 class="why-card-title">UV Protection</h3>
+            <p class="why-card-text">Protect your eyes with premium anti-UV lenses designed for all-day outdoor wear.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/></svg>
+          </div>
+          <div>
+            <h3 class="why-card-title">Ultra Lightweight</h3>
+            <p class="why-card-text">Comfortable frames crafted from titanium and advanced acetate designed for daily wear.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <div>
+            <h3 class="why-card-title">Premium Quality</h3>
+            <p class="why-card-text">Crafted with highly durable materials, luxury structural components, and elegant finishes.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Collections Section -->
+  <section class="section-padding" style="background-color: var(--light-gray-color);">
+    <div class="container">
+      <div class="product-section-header">
+        <span class="section-tag">Our Gallery</span>
+        <h2 class="section-title">Featured Collections</h2>
+        <p>Explore our newest premium eyewear collections.</p>
+      </div>
+
+      <div class="product-grid-horizontal">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/PARZIN PZ66009 Eyeglasses.png" alt="PARZIN PZ66009 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN PZ66009 Eyeglasses</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 550.000</span>
+            <span class="product-price-strike">Rp. 750.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p1">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/PARZIN 61050 Eyeglasses.png" alt="PARZIN 61050 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN 61050 Eyeglasses</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 750.000</span>
+            <span class="product-price-strike">Rp. 1.250.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p2">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <span class="product-tag">Dandelion</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/DANDELION DLN02.png" alt="DANDELION DLN02" class="product-image">
+          </div>
+          <h3 class="product-name">DANDELION DLN02</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 750.000</span>
+            <span class="product-price-strike">Rp. 1.250.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p3">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card">
+          <span class="product-tag">Tocco</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/TOCCO TOSCANO TT1011.png" alt="TOCCO TOSCANO TT1011" class="product-image">
+          </div>
+          <h3 class="product-name">TOCCO TOSCANO TT1011</h3>
+          <p class="product-desc">A timeless round-frame design crafted for everyday comfort and elegance. Perfect for both casual and professional occasions.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 1.000.000</span>
+            <span class="product-price-strike">Rp. 1.450.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p4">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/PARZIN PZ66234 Eyeglasses.png" alt="PARZIN PZ66234 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN PZ66234 Eyeglasses</h3>
+          <p class="product-desc">Stylish square-frame eyewear crafted for confident and contemporary looks with exceptional comfort and lasting performance.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 299.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p5">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+          <span class="product-tag">Parzin</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/PARZIN PZ66318 Eyeglasses.png" alt="PARZIN PZ66318 Eyeglasses" class="product-image">
+          </div>
+          <h3 class="product-name">PARZIN PZ66318 Eyeglasses</h3>
+          <p class="product-desc">Durable optical glasses featuring premium materials and ergonomic comfort for long-lasting performance and optical alignment.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 680.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p6">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card">
+          <span class="product-tag">Dandelion</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/DANDELION DL8815.png" alt="DANDELION DL8815" class="product-image">
+          </div>
+          <h3 class="product-name">DANDELION DL8815</h3>
+          <p class="product-desc">Minimalist frame designed for everyday versatility and durability with a clean aesthetic and visual balance support.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 499.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p7">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card">
+          <span class="product-tag">Tocco</span>
+          <div class="product-image-container">
+            <img src="assets/images/Products/TOCCO TOSCANO TT1059.png" alt="TOCCO TOSCANO TT1059" class="product-image">
+          </div>
+          <h3 class="product-name">TOCCO TOSCANO TT1059</h3>
+          <p class="product-desc">Elegant titanium-inspired design with lightweight construction and superior wearing comfort experience for all-day reliability.</p>
+          <div class="product-pricing">
+            <span class="product-price">Rp. 1.599.000</span>
+          </div>
+          <div class="product-actions">
+            <button class="btn-wishlist" aria-label="Add to Wishlist">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            </button>
+            <button class="btn-add-cart" data-id="p8">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section-padding testimonials-section">
+    <div class="container">
+      <div class="product-section-header text-center">
+        <span class="section-tag">Testimonials</span>
+        <h2 class="section-title">What Our Customers Say</h2>
+      </div>
+
+      <!-- Testimonials Infinite Horizontal Scrolling Track -->
+      <div class="testimonials-track-container">
+        <div class="testimonials-track">
+          
+          <!-- Testimonial 1 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"The frame quality exceeded my expectations. Lightweight, stylish, and comfortable enough for all-day wear. Highly recommended!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_ahmad.png" alt="Ahmad Fauzi" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Ahmad Fauzi</h4>
+                <span class="user-product">Product: TOCCO TOSCANO TT1011</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"I've been wearing these glasses for weeks, and they're incredibly comfortable. The lightweight frame makes them perfect for everyday wear."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_angelina.png" alt="Angelina Christine" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Angelina Christine</h4>
+                <span class="user-product">Product: PARZIN 61050 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"The lenses provide exceptional clarity, filter blue light perfectly, and fit my facial shape with incredible visual ergonomics."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_maulana.png" alt="Maulana Ibrahim" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Maulana Ibrahim</h4>
+                <span class="user-product">Product: PARZIN 61050 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Love this PARZIN eyeglasses! The frame is highly durable and the delivery was extremely fast. Thank you eNVision!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_budi.png" alt="Budi Santoso" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Budi Santoso</h4>
+                <span class="user-product">Product: PARZIN PZ66234 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 5 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Absolutely elegant! The titanium frame is unbelievably light, and it blends seamlessly with my daily professional style."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_dewi.png" alt="Dewi Lestari" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Dewi Lestari</h4>
+                <span class="user-product">Product: TOCCO TOSCANO TT1059</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 6 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"The anti-UV lenses are highly effective. No more eye strain when working in front of my computer for hours. Worth every Rupiah!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_rian.png" alt="Rian Hidayat" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Rian Hidayat</h4>
+                <span class="user-product">Product: DANDELION DL8815</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 7 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Modern aesthetic and supreme visual comfort. I received so many compliments from my colleagues at the office!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_siti.png" alt="Siti Aminah" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Siti Aminah</h4>
+                <span class="user-product">Product: PARZIN PZ66318 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 8 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Perfect fit! The nose pads are soft and don't leave any marks. The premium quality is obvious from the first touch."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_andi.png" alt="Andi Wijaya" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Andi Wijaya</h4>
+                <span class="user-product">Product: PARZIN PZ66009 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 9 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Exceptional optical lenses. The clarity is outstanding, and the hydrophobic coating makes cleaning them effortless."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_rina.png" alt="Rina Kartika" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Rina Kartika</h4>
+                <span class="user-product">Product: TOCCO TOSCANO TT1011</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 10 -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Professional service and premium authentic frames. The loyalty rewards points are a wonderful addition to the experience."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_hendra.png" alt="Hendra Kusuma" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Hendra Kusuma</h4>
+                <span class="user-product">Product: DANDELION DLN02</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ==================== DUPLICATE TESTIMONIALS (For Infinite Seamless Scrolling) ==================== -->
+          
+          <!-- Testimonial 1 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"The frame quality exceeded my expectations. Lightweight, stylish, and comfortable enough for all-day wear. Highly recommended!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_ahmad.png" alt="Ahmad Fauzi" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Ahmad Fauzi</h4>
+                <span class="user-product">Product: TOCCO TOSCANO TT1011</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"I've been wearing these glasses for weeks, and they're incredibly comfortable. The lightweight frame makes them perfect for everyday wear."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_angelina.png" alt="Angelina Christine" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Angelina Christine</h4>
+                <span class="user-product">Product: PARZIN 61050 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"The lenses provide exceptional clarity, filter blue light perfectly, and fit my facial shape with incredible visual ergonomics."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_maulana.png" alt="Maulana Ibrahim" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Maulana Ibrahim</h4>
+                <span class="user-product">Product: PARZIN 61050 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 4 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Love this PARZIN eyeglasses! The frame is highly durable and the delivery was extremely fast. Thank you eNVision!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_budi.png" alt="Budi Santoso" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Budi Santoso</h4>
+                <span class="user-product">Product: PARZIN PZ66234 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 5 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Absolutely elegant! The titanium frame is unbelievably light, and it blends seamlessly with my daily professional style."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_dewi.png" alt="Dewi Lestari" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Dewi Lestari</h4>
+                <span class="user-product">Product: TOCCO TOSCANO TT1059</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 6 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"The anti-UV lenses are highly effective. No more eye strain when working in front of my computer for hours. Worth every Rupiah!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_rian.png" alt="Rian Hidayat" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Rian Hidayat</h4>
+                <span class="user-product">Product: DANDELION DL8815</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 7 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Modern aesthetic and supreme visual comfort. I received so many compliments from my colleagues at the office!"</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_siti.png" alt="Siti Aminah" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Siti Aminah</h4>
+                <span class="user-product">Product: PARZIN PZ66318 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 8 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Perfect fit! The nose pads are soft and don't leave any marks. The premium quality is obvious from the first touch."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_andi.png" alt="Andi Wijaya" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Andi Wijaya</h4>
+                <span class="user-product">Product: PARZIN PZ66009 Eyeglasses</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 9 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Exceptional optical lenses. The clarity is outstanding, and the hydrophobic coating makes cleaning them effortless."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_rina.png" alt="Rina Kartika" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Rina Kartika</h4>
+                <span class="user-product">Product: TOCCO TOSCANO TT1011</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 10 Duplicate -->
+          <div class="testimonial-card">
+            <div class="stars">
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+              <svg viewBox="0 0 20 20"><path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/></svg>
+            </div>
+            <p class="testimonial-text">"Professional service and premium authentic frames. The loyalty rewards points are a wonderful addition to the experience."</p>
+            <div class="testimonial-user">
+              <img src="assets/images/avatars/avatar_hendra.png" alt="Hendra Kusuma" class="testimonial-avatar">
+              <div>
+                <h4 class="user-name">Hendra Kusuma</h4>
+                <span class="user-product">Product: DANDELION DLN02</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="container footer-grid">
+      <!-- Footer Brand -->
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo">eNVision</a>
+        <p class="footer-desc">See The World With Style</p>
+        <p class="footer-desc">
+          eNVision is committed to delivering premium eyewear that combines exceptional clarity, modern design, and all-day comfort. Our collection is crafted to help you see better, look better, and feel more confident every day.
+        </p>
+        <div class="social-links">
+          <a href="https://www.instagram.com" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051C.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </a>
+          <a href="https://www.youtube.com" class="social-icon" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M23.498 6.163a3.003 3.003 0 0 0-2.11-2.11C19.518 3.545 12 3.545 12 3.545s-7.519 0-9.388.508a3.003 3.003 0 0 0-2.11 2.11C0 8.033 0 12 0 12s0 3.967.502 5.837a3.003 3.003 0 0 0 2.11 2.11c1.869.508 9.388.508 9.388.508s7.519 0 9.388-.508a3.002 3.002 0 0 0 2.11-2.11C24 15.967 24 12 24 12s0-3.967-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+          <a href="https://www.facebook.com" class="social-icon" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://x.com" class="social-icon" aria-label="X (Twitter)" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Extra Links -->
+      <div>
+        <h3 class="footer-title">Extra Links</h3>
+        <ul class="footer-links-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/product.html">Product</a></li>
+          <li><a href="pages/rewards.html">Rewards</a></li>
+          <li><a href="pages/about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div>
+        <h3 class="footer-title">Contact</h3>
+        <div class="footer-contact">
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            <span>Medika Square, Jakarta, Indonesia</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            <span>info.envision@gmail.com</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg viewBox="0 0 24 24"><path d="M6.62 10.79a15.149 15.149 0 0 0 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.46.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            <span>(+62) 856-1287-9087</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>© 2026 eNVision. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Script Hooks -->
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
