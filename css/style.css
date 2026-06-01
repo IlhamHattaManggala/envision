@@ -601,13 +601,19 @@ header {
   background-color: var(--light-gray-color);
 }
 
-/* Testimonials Infinite Marquee Scroller */
+/* Testimonials Slider Wrapper */
+.testimonials-slider-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 32px;
+}
+
+/* Testimonials Slider Container */
 .testimonials-track-container {
   overflow: hidden;
   width: 100%;
   position: relative;
   padding: 20px 0;
-  margin-top: 32px;
 }
 
 /* Beautiful fading gradient masks on the left and right edges for a premium seamless blending effect */
@@ -620,6 +626,7 @@ header {
   height: 100%;
   z-index: 10;
   pointer-events: none;
+  transition: opacity var(--transition-speed);
 }
 
 .testimonials-track-container::before {
@@ -632,15 +639,21 @@ header {
   background: linear-gradient(-90deg, var(--light-gray-color) 0%, rgba(248, 250, 252, 0) 100%);
 }
 
+/* Dynamically hide fading masks at the start/end bounds to prevent card content blurring */
+.testimonials-track-container.at-start::before {
+  opacity: 0;
+}
+
+.testimonials-track-container.at-end::after {
+  opacity: 0;
+}
+
 .testimonials-track {
   display: flex;
   gap: 28px;
   width: max-content;
-  animation: scrollTestimonials 50s linear infinite;
-}
-
-.testimonials-track:hover {
-  animation-play-state: paused; /* Pause on hover is a premium HCI touch */
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); /* premium decelerating animation */
+  will-change: transform;
 }
 
 .testimonials-track .testimonial-card {
@@ -648,13 +661,63 @@ header {
   flex-shrink: 0;
 }
 
-@keyframes scrollTestimonials {
-  0% {
-    transform: translateX(0);
+/* Premium Slider Navigation Buttons */
+.testimonials-slider-wrapper .slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 48px;
+  height: 48px;
+  background-color: var(--white-color);
+  color: var(--navy-dark-color);
+  border: 1px solid var(--border-color-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--box-shadow-sm);
+  z-index: 20;
+  transition: all var(--transition-speed);
+}
+
+.testimonials-slider-wrapper .slider-btn:hover {
+  background-color: var(--navy-dark-color);
+  color: var(--white-color);
+  box-shadow: var(--box-shadow-md);
+  transform: translateY(-50%) scale(1.08);
+}
+
+.testimonials-slider-wrapper .slider-btn:active {
+  transform: translateY(-50%) scale(0.92);
+}
+
+.testimonials-slider-wrapper .slider-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.testimonials-slider-wrapper .prev-btn {
+  left: -24px;
+}
+
+.testimonials-slider-wrapper .next-btn {
+  right: -24px;
+}
+
+.testimonials-slider-wrapper .slider-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive Slider Buttons inside Viewport */
+@media (max-width: 1240px) {
+  .testimonials-slider-wrapper .prev-btn {
+    left: 10px;
   }
-  100% {
-    /* 10 cards * (360px card width + 28px gap) = 3880px horizontal shift */
-    transform: translateX(-3880px);
+  .testimonials-slider-wrapper .next-btn {
+    right: 10px;
   }
 }
 

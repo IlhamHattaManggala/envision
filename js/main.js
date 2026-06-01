@@ -135,4 +135,86 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }, 3000);
   };
+
+  // 5. Testimonials Slider Navigation Logic
+  const track = document.getElementById('testimonials-track');
+  const prevBtn = document.getElementById('testimonial-prev');
+  const nextBtn = document.getElementById('testimonial-next');
+
+  if (track && prevBtn && nextBtn) {
+    const cards = track.querySelectorAll('.testimonial-card');
+    let currentIndex = 0;
+
+    function updateSlider() {
+      if (cards.length === 0) return;
+      
+      const cardWidth = cards[0].offsetWidth;
+      const style = window.getComputedStyle(track);
+      const gap = parseFloat(style.gap) || 0;
+      
+      // Calculate translation offset
+      const shift = currentIndex * (cardWidth + gap);
+      track.style.transform = `translateX(-${shift}px)`;
+      
+      // Update buttons disabled states
+      prevBtn.disabled = currentIndex === 0;
+      
+      // Calculate the boundary based on viewport visibility
+      const container = track.parentElement;
+      const containerWidth = container ? container.offsetWidth : window.innerWidth;
+      const visibleCount = Math.floor(containerWidth / (cardWidth + gap));
+      const maxVisibleIndex = cards.length - (visibleCount > 0 ? visibleCount : 1);
+      const isAtEnd = currentIndex >= Math.max(0, maxVisibleIndex);
+      
+      nextBtn.disabled = isAtEnd;
+
+      // Dynamic boundary classes for overlay fading masks
+      if (container) {
+        if (currentIndex === 0) {
+          container.classList.add('at-start');
+        } else {
+          container.classList.remove('at-start');
+        }
+        
+        if (isAtEnd) {
+          container.classList.add('at-end');
+        } else {
+          container.classList.remove('at-end');
+        }
+      }
+    }
+
+    nextBtn.addEventListener('click', () => {
+      const containerWidth = track.parentElement.offsetWidth;
+      const cardWidth = cards[0].offsetWidth;
+      const style = window.getComputedStyle(track);
+      const gap = parseFloat(style.gap) || 0;
+      const visibleCount = Math.floor(containerWidth / (cardWidth + gap));
+      const maxVisibleIndex = cards.length - (visibleCount > 0 ? visibleCount : 1);
+      
+      if (currentIndex < maxVisibleIndex) {
+        currentIndex++;
+        updateSlider();
+      }
+    });
+
+    prevBtn.addEventListener('click', () => {
+      if (currentIndex > 0) {
+        currentIndex--;
+        updateSlider();
+      }
+    });
+
+    // Debounced resize handler for premium performance
+    let resizeTimeout;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(() => {
+        updateSlider();
+      }, 100);
+    });
+
+    // Initial slider rendering
+    updateSlider();
+  }
 });
